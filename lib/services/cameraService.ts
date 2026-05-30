@@ -31,11 +31,11 @@ const API_BASE_URL = 'http://localhost:8000/api/v1';
 
 // Available filter types
 export const AVAILABLE_FILTERS = [
-  { name: 'OllamaVision', description: 'General-purpose AI vision filter' },
-  { name: 'AnimalDetection', description: 'Detect animals in camera feed' },
-  { name: 'Attendance', description: 'Track people attendance' },
-  { name: 'VehicleDetection', description: 'Detect vehicles in camera feed' },
-  { name: 'authorized_entry', description: 'Track authorized entry access' }
+  { name: 'VespaVelutina', description: 'Nhận diện Ong bắp cày châu Á (Xâm lấn)' },
+  { name: 'VespaCrabro', description: 'Nhận diện Ong bắp cày châu Âu' },
+  { name: 'VespulaVulgaris', description: 'Nhận diện Ong vàng (Ong chân vàng)' },
+  { name: 'HoneybeeDetection', description: 'Theo dõi hoạt động đàn Ong mật' },
+  { name: 'IoTSensors', description: 'Đọc dữ liệu cảm biến Nhiệt độ/Độ ẩm' }
 ];
 
 /**

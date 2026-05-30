@@ -9,8 +9,8 @@ import { AuthGuard } from "@/components/auth/auth-guard";
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: "SecureView AI - CCTV Monitoring",
-  description: "Advanced CCTV monitoring with AI-powered analytics",
+  title: "WaspGuard AI - Hệ thống Giám sát Ong Bắp Cày",
+  description: "Hệ thống AI và IoT trong phát hiện và theo dõi nguy cơ xâm lấn của ong bắp cày trong môi trường nông nghiệp",
 };
 
 export default function RootLayout({

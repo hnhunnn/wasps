@@ -8,10 +8,10 @@ interface GeneralSettings {
 }
 
 const defaultSettings: GeneralSettings = {
-  systemName: 'SecureView AI',
-  timezone: 'UTC-5',
-  dateFormat: 'MM/DD/YYYY',
-  timeFormat: '12h',
+  systemName: 'WaspGuard AI',
+  timezone: 'Asia/Ho_Chi_Minh',
+  dateFormat: 'DD/MM/YYYY',
+  timeFormat: '24h',
 };
 
 export function useGeneralSettings() {

@@ -23,6 +23,10 @@ export function useNotifications() {
     setNotifications(notifications.map(notification => ({ ...notification, read: true })));
   };
 
+  const clearAllNotifications = () => {
+    setNotifications([]);
+  };
+
   const addNotification = (notification: Omit<Notification, 'id' | 'read'>) => {
     const newNotification: Notification = {
       ...notification,
@@ -35,6 +39,7 @@ export function useNotifications() {
   return {
     notifications,
     clearNotification,
+    clearAllNotifications,
     markAsRead,
     markAllAsRead,
     addNotification

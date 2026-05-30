@@ -17,6 +17,7 @@ import {
   BrainCircuit,
   FlaskConical, // Added for Test icon
   Bell, // Added for Notifications icon
+  History, // Added for Detection History
 } from 'lucide-react';
 import { useAuth } from '@/components/providers/auth-provider';
 import {
@@ -74,19 +75,14 @@ export default function Sidebar() {
       ],
     },
     {
-      title: 'Health',
-      href: '/dashboard/health',
-      icon: <Activity className="w-5 h-5" />,
+      title: 'Detection History',
+      href: '/dashboard/detection-history',
+      icon: <History className="w-5 h-5" />,
     },
     {
       title: 'AI Assistant',
       href: '/dashboard/ai-assistant',
       icon: <BrainCircuit className="w-5 h-5" />,
-    },
-    {
-      title: 'Test', // New Test menu
-      href: '/dashboard/test',
-      icon: <FlaskConical className="w-5 h-5" />,
     },
     {
       title: 'Settings',
